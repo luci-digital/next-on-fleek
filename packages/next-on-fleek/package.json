@@ -58,7 +58,7 @@
 		"chalk": "^5.2.0",
 		"chokidar": "^3.5.3",
 		"commander": "^11.1.0",
-		"esbuild": "^0.15.3",
+		"esbuild": "^0.25.0",
 		"files-from-path": "^1.0.4",
 		"fleek-function-utils": "^0.1.3",
 		"js-yaml": "^4.1.0",
