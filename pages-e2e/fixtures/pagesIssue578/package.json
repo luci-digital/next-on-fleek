@@ -14,7 +14,7 @@
 		"p": "npm run pages:build && npm run pages:dev"
 	},
 	"dependencies": {
-		"next": "14.0.3",
+		"next": "15.5.15",
 		"react": "^18",
 		"react-dom": "^18"
 	},
@@ -25,6 +25,6 @@
 		"@types/react": "^18",
 		"@types/react-dom": "^18",
 		"typescript": "^5",
-		"vercel": "^32.6.1"
+		"vercel": "^53.1.0"
 	}
 }

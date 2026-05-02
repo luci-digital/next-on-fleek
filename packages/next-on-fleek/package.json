@@ -89,7 +89,7 @@
 	},
 	"peerDependencies": {
 		"@cloudflare/workers-types": "^4.20240208.0",
-		"vercel": ">=30.0.0"
+		"vercel": "^53.1.0"
 	},
 	"peerDependenciesMeta": {
 		"@cloudflare/workers-types": {
